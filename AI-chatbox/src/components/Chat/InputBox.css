@@ -1,0 +1,59 @@
+/* Input Wrapper */
+.input-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 10px;
+  background: #020617;
+  border-radius: 12px;
+  margin-top: 10px;
+  border: 1px solid #1e293b;
+}
+
+/* Textarea */
+.chat-input {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  font-size: 14px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+.chat-input::-webkit-scrollbar {
+  width: 4px;
+}
+.chat-input::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+/* Send Button */
+.send-btn {
+  background: #3b82f6;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.send-btn:hover {
+  background: #2563eb;
+}
+
+/* Disabled */
+.send-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

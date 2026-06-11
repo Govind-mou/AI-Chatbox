@@ -1,0 +1,64 @@
+/* Container */
+.suggestions-container {
+  margin-bottom: 15px;
+}
+
+/* Tabs */
+.suggestion-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: 0.3s;
+}
+
+.tab-btn:hover {
+  background: #334155;
+}
+
+.tab-btn.active {
+  background: #3b82f6;
+}
+
+/* Prompt Buttons */
+.suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.suggestion-btn {
+  padding: 8px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  color: #e2e8f0;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.suggestion-btn:hover {
+  background: #1e293b;
+  transform: translateY(-2px);
+}
+
+/* Disabled */
+.suggestion-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
